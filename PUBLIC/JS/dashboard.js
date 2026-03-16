@@ -1,0 +1,1 @@
+// Placeholder para futuras funções do dashboard

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Secreto Jota</title>
+    <link rel="stylesheet" href="CSS/login.css">
+    <link rel="stylesheet" href="CSS/dashboard.css">
+    <link rel="stylesheet" href="CSS/navbar.css">
+    <link rel="stylesheet" href="CSS/chat.css">
+    <script defer src="JS/login.js"></script>
+    <script defer src="JS/dashboard.js"></script>
+    <script defer src="JS/chat.js"></script>
+</head>
+<body>
+    <div id="loginPage">
+        <div id="cardLogin">
+            <h2>Bem-vindo ao Chat Secreto Jota</h2>
+            <input id="username" class="text" placeholder="Usuário">
+            <input id="senha" class="text" type="password" placeholder="Senha">
+            <button id="entrar" class="button">Entrar</button>
+        </div>
+    </div>
+    <div id="dashboardPage" style="display:none;">
+        <nav class="navbar">
+            <div class="navbar-logo">Jota</div>
+            <ul class="navbar-links">
+                <li><a href="#" id="nav-chat">Chat Secreto</a></li>
+            </ul>
+        </nav>
+        <div id="dashboardContent">
+            <div id="chatPage" style="display:none;">
+                <div class="chat-container">
+                    <div class="chat-header">Chat Secreto Jota</div>
+                    <div class="chat-messages" id="chatMessages"></div>
+                    <div class="chat-input-area">
+                        <input type="text" id="chatInput" placeholder="Digite sua mensagem...">
+                        <button id="sendBtn">Enviar</button>
+                    </div>
+                </div>
+            </div>
+            <div id="dashboardBg" class="dashboard-bg"></div>
+        </div>
+    </div>
+</body>
+</html>
